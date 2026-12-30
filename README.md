@@ -25,6 +25,7 @@ Narra-Table 团队共享的 Agent Skills 仓库。这里收录团队约定好的
 | [`person-review`](./skills/person-review/SKILL.md) | 跳出作者实现主线的独立多维度交付评审（防过度设计与「在上层补底层」） |
 | [`functional-testing`](./skills/functional-testing/SKILL.md) | 设计并执行真实入口功能实测，核对构建、环境隔离与可观察运行证据 |
 | [`product-interaction-design`](./skills/product-interaction-design/SKILL.md) | 为可见流程、交互、默认值与失败恢复制定可落地的产品交互方案 |
+| [`flat-minimal-ui`](./skills/flat-minimal-ui/SKILL.md) | 扁平极简与界面即说明 UI 规范（同心圆角阶梯、零布局跳动、分层快捷键、窄屏触控与可逆操作安全） |
 | [`sidecar-devbench`](./skills/sidecar-devbench/SKILL.md) | 语言无关、领域无关的零侵入伴生开发台方法论（八条架构不变量、Tier 1→3 演进与落地手册） |
 
 ### 文档与创作通用
